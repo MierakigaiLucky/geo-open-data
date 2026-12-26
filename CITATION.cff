@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use these data, please cite them as below."
 title: "Open data on Generative Engine Optimization (GEO) in Indonesia"
 type: dataset
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-26"
 license: CC-BY-4.0
 url: "https://luckyharyadi.com/id/statistik/"
@@ -17,3 +17,24 @@ keywords:
   - ChatGPT
   - citations
   - Indonesia
+references:
+  - type: dataset
+    title: "ChatGPT citations for Indonesian B2B buyer questions"
+    version: "1.0"
+    date-released: "2026-12-26"
+    license: CC-BY-4.0
+    doi: "10.5281/zenodo.25664093"
+    authors:
+      - family-names: Haryadi
+        given-names: Lucky Surya
+        orcid: "https://orcid.org/0000-0001-9858-4929"
+  - type: dataset
+    title: "GEO and SEO test of 100 Indonesian company websites"
+    version: "1.0"
+    date-released: "2026-12-26"
+    license: CC-BY-4.0
+    doi: "10.5281/zenodo.25664354"
+    authors:
+      - family-names: Haryadi
+        given-names: Lucky Surya
+        orcid: "https://orcid.org/0000-0001-9858-4929"
