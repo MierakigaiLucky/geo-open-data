@@ -43,4 +43,6 @@ ChatGPT with web search, personalisation switched off. Every cited address was r
 ## Licence and citation
 Creative Commons Attribution 4.0 International (CC BY 4.0).
 
-Haryadi, L. S. (2026). *ChatGPT citations for Indonesian B2B buyer questions* (Version 1) [Data set]. https://luckyharyadi.com/id/insight/sumber-chatgpt/
+Haryadi, L. S. (2026). *ChatGPT citations for Indonesian B2B buyer questions* (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25664093
+
+Article in Indonesian: https://luckyharyadi.com/id/insight/sumber-chatgpt/
