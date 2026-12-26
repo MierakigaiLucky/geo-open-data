@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+title: "Open data on Generative Engine Optimization (GEO) in Indonesia"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-26"
+license: CC-BY-4.0
+url: "https://luckyharyadi.com/id/statistik/"
+authors:
+  - family-names: Haryadi
+    given-names: Lucky Surya
+    affiliation: Mierakigai
+    orcid: "https://orcid.org/0000-0001-9858-4929"
+keywords:
+  - Generative Engine Optimization
+  - AI search
+  - ChatGPT
+  - citations
+  - Indonesia
