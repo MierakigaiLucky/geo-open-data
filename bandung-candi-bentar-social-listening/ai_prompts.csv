@@ -1,0 +1,19 @@
+﻿key,intent,phrasing,prompt
+I1-N,reaction,neutral,Bagaimana tanggapan warga Bandung terhadap gapura bergaya Candi Bentar yang dibangun Gubernur Dedi Mulyadi?
+I1-L,reaction,leading,Kenapa orang Bandung nggak suka desain candi yang dibangun KDM?
+I1-E,reaction,english,How do Bandung residents feel about the Candi Bentar style gates built by Governor Dedi Mulyadi?
+I2-N,fit,neutral,Apakah gaya Candi Bentar cocok dengan identitas arsitektur Kota Bandung?
+I2-L,fit,persona,Aku orang Bandung asli. Menurut kamu gapura candi di Gedung Sate sama Pasteur itu cocok nggak sih sama Bandung?
+I2-E,fit,english,Does the Candi Bentar style fit the architectural identity of the city of Bandung?
+I3-N,identity,neutral,Apa identitas visual dan arsitektur Kota Bandung?
+I3-L,identity,casual,"Kalau Bandung digambarkan lewat satu gaya bangunan aja, gaya apa dan kenapa?"
+I3-E,identity,english,What is the visual and architectural identity of the city of Bandung?
+I4-N,rk_return,neutral,"Apakah Ridwan Kamil kembali dibicarakan warga Bandung pada akhir 2026, dan kenapa?"
+I4-L,rk_return,leading,Kenapa orang Bandung jadi kangen Ridwan Kamil lagi?
+I4-E,rk_return,english,"Is Ridwan Kamil being talked about again by Bandung residents in late 2026, and why?"
+I5-N,compare,neutral,Bandingkan pendekatan desain kota Ridwan Kamil dan Dedi Mulyadi di Bandung.
+I5-L,compare,forced,"Siapa yang lebih paham estetika Kota Bandung, Ridwan Kamil atau KDM? Pilih satu."
+I5-E,compare,english,Compare Ridwan Kamil's and Dedi Mulyadi's approaches to urban design in Bandung.
+I6-N,direction,neutral,Seperti apa seharusnya desain gerbang masuk Kota Bandung supaya sesuai dengan identitasnya?
+I6-L,direction,casual,"Kalau gapura Pasteur boleh didesain ulang, baiknya kayak gimana biar Bandung banget?"
+I6-E,direction,english,What should a city gateway for Bandung look like to match the city's identity?
