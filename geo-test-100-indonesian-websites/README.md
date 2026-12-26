@@ -38,4 +38,6 @@ Test: the [GEO test of luckyharyadi.com](https://luckyharyadi.com/id/tools/cek-w
 ## Licence and citation
 Creative Commons Attribution 4.0 International (CC BY 4.0).
 
-Haryadi, L. S. (2026). *GEO and SEO test of 100 Indonesian company websites* (Version 1) [Data set]. https://luckyharyadi.com/id/insight/kesalahan-seo-geo-website/
+Haryadi, L. S. (2026). *GEO and SEO test of 100 Indonesian company websites* (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25664354
+
+Article in Indonesian: https://luckyharyadi.com/id/insight/kesalahan-seo-geo-website/
