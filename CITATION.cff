@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use these data, please cite them as below."
 title: "Open data on Generative Engine Optimization (GEO) in Indonesia"
 type: dataset
-version: "1.2.0"
-date-released: "2026-12-26"
+version: "1.3.0"
+date-released: "2026-12-30"
 license: CC-BY-4.0
 url: "https://luckyharyadi.com/id/statistik/"
 authors:
@@ -34,6 +34,16 @@ references:
     date-released: "2026-12-26"
     license: CC-BY-4.0
     doi: "10.5281/zenodo.25664354"
+    authors:
+      - family-names: Haryadi
+        given-names: Lucky Surya
+        orcid: "https://orcid.org/0000-0001-9858-4929"
+  - type: dataset
+    title: "GEO and SEO test of 1,379 Indonesian company websites"
+    version: "2.0"
+    date-released: "2026-12-30"
+    license: CC-BY-4.0
+    doi: "10.5281/zenodo.25776432"
     authors:
       - family-names: Haryadi
         given-names: Lucky Surya
