@@ -3,6 +3,8 @@
 Study by Lucky Surya Haryadi (ORCID [0000-0001-9858-4929](https://orcid.org/0000-0001-9858-4929)), Mierakigai, Bandung.
 Tested on 26 December 2026. Version 1.
 
+**A newer version exists:** version 2 tests 1,379 websites in 46 trades (29 December 2026). Folder [`geo-test-1379-indonesian-websites`](../geo-test-1379-indonesian-websites), https://doi.org/10.5281/zenodo.25776432. The file and the numbers below are version 1, unchanged.
+
 **Question:** which SEO and GEO (Generative Engine Optimization) mistakes are most common on Indonesian company websites?
 
 ## File
